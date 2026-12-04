@@ -1,0 +1,12 @@
+# Configuración local de Streamlit: sin estadísticas de uso ni conexiones fuera del equipo.
+[browser]
+gatherUsageStats = false
+serverAddress = "127.0.0.1"
+
+[server]
+headless = true
+port = 8501
+
+[client]
+# Quita el botón «Deploy» (publicaría la app en Streamlit Community Cloud).
+toolbarMode = "minimal"

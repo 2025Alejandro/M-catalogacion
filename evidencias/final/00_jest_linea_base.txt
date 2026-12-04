@@ -1,0 +1,15 @@
+ Container catalogacion-test-run-54a339275fd1 Creating 
+ Container catalogacion-test-run-54a339275fd1 Created 
+
+> catalogacion@0.2.0 test
+> react-scripts test --watchAll=false
+
+PASS src/tests/paridad.test.js
+PASS src/tests/multimodal.test.js
+PASS src/tests/conversaciones.test.js
+
+Test Suites: 3 passed, 3 total
+Tests:       50 passed, 50 total
+Snapshots:   0 total
+Time:        0.936 s
+Ran all test suites.

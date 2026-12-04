@@ -4,7 +4,92 @@ Maqueta web de un asistente conversacional para consultar un acervo histórico d
 
 El catálogo es ficticio. La interfaz lo dice en un banner fijo.
 
-## Por qué el modelo es simulado
+## Fase final: vLLM + Gemma 3 (local)
+
+El chat ya no depende de respuestas simuladas. El modelo de lenguaje es **Gemma 3 12B-it cuantizado a 4 bits (W4A16)**, servido con **vLLM** en la GPU del equipo, con una API compatible con OpenAI. Todo corre en este equipo, dentro de contenedores: no se usa ninguna API en la nube, nada se publica fuera del equipo y los contenedores no tienen salida a internet. Las secciones siguientes («Por qué el modelo es simulado», «Avance 2») describen la maqueta React, que sigue en el repositorio como línea base (etiqueta `v0.2-linea-base`).
+
+```
+Navegador ──127.0.0.1:8501──▶ Streamlit (interfaz/) ──HTTP + X-API-Key──▶ API Flask (servicio/api) ──▶ agente híbrido (servicio/catalogacion)
+                                chat + monitoreo          red interna       clave, CORS, límite          ├─ extracción + recuperación del catálogo
+                                                                            ├─ SVM del Avance 2 + reglas del Avance 1 (primer filtro)
+                                                                            ├─ clasificador visual (predicciones del Avance 2)
+                                                                            ├─ cliente_modelo.py: ÚNICA puerta al modelo ──▶ vLLM :8000 (red interna)
+                                                                            ├─ validación de IDs y timecodes antes de mostrar
+                                                                            └─ monitoreo: tokens, nvidia-smi cada 1 s, métricas Prometheus de vLLM
+```
+
+Cómo decide el agente:
+
+- **Confianza alta** (reglas y SVM coinciden): responde con las plantillas del catálogo, sin llamar al modelo. En resumen, búsqueda por tema, frase, relacionados e imagen, el modelo añade un «Resumen del modelo» breve.
+- **Consulta abierta o en desacuerdo:** el modelo **planea** y devuelve un JSON `{accion, id, tiempo, terminos, frase}` con salida guiada. El controlador valida acción, ID y timecode contra el catálogo, descarta y registra lo inventado, y ejecuta el plan con las reglas.
+- **Modelo apagado o tiempo agotado:** avisa y entrega la respuesta de reglas.
+- **Fuera de alcance:** rechazo amable sin llamar al modelo.
+
+### Ejecutar
+
+Hace falta Docker Desktop con GPU NVIDIA (WSL2). Pasos:
+
+1. Copia `.env.example` a `.env` y genera una `API_CLAVE` aleatoria.
+2. Preparación, una sola vez: descarga el modelo al volumen `modelos_hf` (no pide token). Es el único paso que usa internet, junto con construir las imágenes (`--build` instala los paquetes de Python). Usar Gemma implica aceptar los Términos de uso de Gemma de Google.
+
+```powershell
+docker volume create modelos_hf
+```
+
+```powershell
+docker run --rm -v modelos_hf:/hf -e HF_HOME=/hf python:3.12-slim sh -c "pip install -q huggingface_hub && hf download RedHatAI/gemma-3-12b-it-quantized.w4a16 --exclude '*.md'"
+```
+
+3. Levanta los servicios:
+
+```powershell
+docker compose up -d --build vllm api interfaz
+```
+
+- Chat y monitoreo: http://127.0.0.1:8501 (la página «Monitoreo» está en el menú lateral). Es el único puerto que se abre, y solo en este equipo.
+- La API y vLLM no tienen puertos en el equipo: solo se ven entre contenedores, por la red interna `privada`. El arranque de vLLM tarda unos 2 minutos. Para consultar la API a mano: `docker compose exec api python -c "import requests; print(requests.get('http://127.0.0.1:5000/api/salud').json())"`.
+
+**Aislamiento de red.** Mientras corren, los contenedores no pueden salir del equipo:
+
+- `vllm` y `api` están solo en la red interna `privada` (`internal: true`), que no tiene puerta de enlace hacia fuera.
+- `interfaz` necesita una segunda red para publicar 127.0.0.1:8501. Al arrancar, `interfaz/arranque.sh` borra su ruta hacia internet y comprueba que no quede ninguna; si no lo logra, la interfaz no arranca. Después Streamlit corre sin privilegios, así que no puede volver a crear la ruta.
+- El DNS de los tres servicios apunta a 127.0.0.1: los nombres de internet no se resuelven.
+- vLLM carga el modelo sin conexión (`HF_HUB_OFFLINE=1`) y no envía estadísticas de uso. Streamlit tampoco (`gatherUsageStats = false`).
+- `pruebas_api`, `test` y `ml` corren sin red (`network_mode: none`). La maqueta React (`web`) solo se publica en 127.0.0.1:3000.
+- La tarjeta «Ejecución 100 % local» de la página de monitoreo comprueba en vivo que la API y la interfaz no tienen ruta a internet.
+
+**Bajada del modelo por inactividad.** Si el chat pasa 10 minutos sin mensajes, la API baja el modelo de la GPU y la VRAM vuelve a reposo (de unos 13,3 GB a unos 2,2 GB en la RTX 5080). El siguiente mensaje lo vuelve a subir en unos 7 segundos, y desde ahí queda arriba otros 10 minutos; cada mensaje reinicia la cuenta.
+
+- **Qué cuenta como actividad:** cada mensaje del chat, aunque se resuelva solo con reglas. Ese mensaje se responde de inmediato y el modelo sube en segundo plano. Leer la página de monitoreo no cuenta.
+- **Si el mensaje necesita el modelo:** espera a que termine de subir (como máximo `TIMEOUT_SUBIDA_MODELO`, 60 s). Si no sube a tiempo, responde con reglas y un aviso.
+- **Cómo se baja:** con el modo suspensión de vLLM (`--enable-sleep-mode`, nivel 2). Se borran los pesos y la caché KV de la GPU sin dejar copia en la RAM; al subir, vLLM relee los pesos del disco local (`/models`). No se descarga nada ni se reinicia el contenedor.
+- **Configuración:** el plazo es `MODELO_INACTIVIDAD_S` en `.env` (600 por omisión; 0 lo desactiva). `NIVEL_SUSPENSION_MODELO=1` guarda los pesos en la RAM del equipo (unos 8 GB más) a cambio de subir en unos 2 s.
+- **RAM de WSL:** `%USERPROFILE%\.wslconfig` limita WSL (y con él Docker) a 16 GB (`memory=16GB`) y devuelve a Windows la caché que ya no usa (`autoMemoryReclaim`). Cambiarlo requiere `wsl --shutdown`.
+- **Seguimiento:** la página de monitoreo muestra el estado («arriba · se baja en m:ss» o «abajo») y la lista de bajadas y subidas con la VRAM antes y después. Las mismas bajadas y subidas se guardan en `registros/eventos_modelo.jsonl`.
+
+**Bandera de retroceso.** Con `MODO_MODELO=simulado` en `.env`, `docker compose up -d api` deja solo reglas, sin modelo y sin tocar la interfaz. Con `PLANEACION_ACTIVA=false` se desactiva solo la planeación.
+
+### Pruebas
+
+Sin GPU (77 pruebas: paridad con el Avance 1, paridad del SVM, 10 preguntas de referencia, P1 a P10 con un modelo falso, API y bajada por inactividad con un reloj simulado):
+
+```powershell
+docker compose run --rm pruebas_api
+```
+
+En vivo, con vLLM encendido (los modos son `referencia`, `escenarios`, `medicion`, `carga`, `apagado`, `inactividad` y `desconexion`; este último comprueba la tabla de rutas del contenedor sin intentar ninguna conexión hacia fuera):
+
+```powershell
+docker compose exec api python pruebas/escenarios_en_vivo.py escenarios
+```
+
+Los resultados se guardan en `registros/vivo/`. Las evidencias de la entrega y las tablas de P1 a P12, de la sección 6.4 y de la carga están en [evidencias/final/RESULTADOS.md](evidencias/final/RESULTADOS.md).
+
+### Demostración (etapa 7)
+
+La demostración se hace en este equipo, en http://127.0.0.1:8501. No hay URL pública, túnel ni interfaz en la nube: el proyecto no se expone fuera del equipo. Para el video conviene repetir la prueba de desconexión con el internet del equipo apagado (Wi-Fi o cable) y mostrar que el chat sigue respondiendo con el modelo.
+
+## Por qué el modelo es simulado (maqueta React, Avance 1 y 2)
 
 El diseño real usa un modelo de lenguaje: recibe la pregunta junto con los registros recuperados, detecta la intención y redacta la respuesta. No es un chatbot de frases fijas elegidas a mano en la interfaz.
 

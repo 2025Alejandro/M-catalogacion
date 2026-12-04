@@ -1,0 +1,12 @@
+[
+  {"n": 1, "pregunta": "¿De qué trata el material NT20045?", "intencion": "resumen_material", "debe_contener": ["NT20045", "tarifas"], "ids_esperados": ["NT20045"]},
+  {"n": 2, "pregunta": "¿Qué es el material EN10388?", "intencion": "buscar_por_id", "debe_contener": ["00:18:45", "Completado"], "ids_esperados": ["EN10388"]},
+  {"n": 3, "pregunta": "Muéstrame el EN99999", "intencion": "buscar_por_id", "debe_contener": ["no existe en el catálogo"], "ids_esperados": []},
+  {"n": 4, "pregunta": "Materiales sobre inundaciones", "intencion": "buscar_por_tema", "debe_contener": ["EN10388"], "ids_esperados": ["EN10388"]},
+  {"n": 5, "pregunta": "¿En qué minuto dijeron que no habrá aumento?", "intencion": "buscar_por_frase", "debe_contener": ["NT20045", "00:21:48"], "ids_esperados": ["NT20045"]},
+  {"n": 6, "pregunta": "¿Qué se dice en el minuto 21:48 del NT20045?", "intencion": "fragmento_por_timecode", "debe_contener": ["00:21:48", "no habrá aumento en la tarifa"], "ids_esperados": ["NT20045"]},
+  {"n": 7, "pregunta": "¿Aparece alguna persona en el EN10388?", "intencion": "personas_en_material", "debe_contener": ["Ricardo Salas"], "ids_esperados": ["EN10388"]},
+  {"n": 8, "pregunta": "¿En qué materiales aparece Laura Mendoza?", "intencion": "buscar_por_persona", "debe_contener": ["EN10391"], "ids_esperados": ["EN10391"]},
+  {"n": 9, "pregunta": "Entrevistas ingresadas esta semana", "intencion": "buscar_por_fecha_tipo", "debe_contener": ["EN10388", "EN10391"], "ids_esperados": ["EN10388", "EN10391"]},
+  {"n": 10, "pregunta": "¿Ya puedo consultar el NT20150?", "intencion": "disponibilidad_validacion", "debe_contener": ["En cola"], "ids_esperados": ["NT20150"]}
+]

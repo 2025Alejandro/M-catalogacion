@@ -1,0 +1,13 @@
+{"fecha": "2026-12-03T07:42:07-06:00",
+"puertos_en_el_equipo": {
+"127.0.0.1:8501": "200",
+"127.0.0.1:5000": "000",
+"127.0.0.1:8000": "000",
+"ip_de_la_red_local:8501": "000"},
+"contenedores": [
+{"servicio": "vllm", "ruta_por_defecto": false, "salidas": {"1.1.1.1:443": "bloqueada (OSError)", "8.8.8.8:53": "bloqueada (OSError)"}, "dns": {"huggingface.co": "no se resuelve", "api": "172.20.0.3", "vllm": "172.20.0.2"}}
+,{"servicio": "api", "ruta_por_defecto": false, "salidas": {"1.1.1.1:443": "bloqueada (OSError)", "8.8.8.8:53": "bloqueada (OSError)"}, "dns": {"huggingface.co": "no se resuelve", "api": "172.20.0.3", "vllm": "172.20.0.2"}}
+,{"servicio": "interfaz", "ruta_por_defecto": false, "salidas": {"1.1.1.1:443": "bloqueada (OSError)", "8.8.8.8:53": "bloqueada (OSError)"}, "dns": {"huggingface.co": "no se resuelve", "api": "172.20.0.3", "vllm": "172.20.0.2"}}
+],
+"interfaz_capacidades_proceso_streamlit": "0000000000000000",
+"redes": {"privada_internal": true}}

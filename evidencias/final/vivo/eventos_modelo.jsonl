@@ -1,0 +1,13 @@
+{"t": 1796306180.736326, "evento": "bajado", "motivo": "65 s sin actividad del chat", "duracion_s": 1.54, "vram_antes_mib": 13273.0, "vram_despues_mib": 2245.0}
+{"t": 1796306201.6102595, "evento": "subido", "motivo": "actividad del chat", "duracion_s": 1.85, "vram_antes_mib": 2245.0, "vram_despues_mib": 13272.0}
+{"t": 1796306266.817846, "evento": "bajado", "motivo": "63 s sin actividad del chat", "duracion_s": 1.03, "vram_antes_mib": 13272.0, "vram_despues_mib": 2246.0}
+{"t": 1796306277.665178, "evento": "subido", "motivo": "actividad del chat", "duracion_s": 2.17, "vram_antes_mib": 2246.0, "vram_despues_mib": 13212.0}
+{"t": 1796306895.201536, "evento": "bajado", "motivo": "600 s sin actividad del chat", "duracion_s": 1.41, "vram_antes_mib": 13275.0, "vram_despues_mib": 2249.0}
+{"t": 1796306916.927424, "evento": "subido", "motivo": "actividad del chat", "duracion_s": 2.12, "vram_antes_mib": 2249.0, "vram_despues_mib": 13275.0}
+{"t": 1796307521.8540492, "evento": "bajado", "motivo": "603 s sin actividad del chat", "duracion_s": 1.28, "vram_antes_mib": 13280.0, "vram_despues_mib": 2254.0}
+{"t": 1796315184.9499238, "evento": "subido", "motivo": "actividad del chat", "duracion_s": 6.21, "vram_antes_mib": 1841.0, "vram_despues_mib": 12902.0}
+{"t": 1796315835.098581, "evento": "bajado", "motivo": "602 s sin actividad del chat", "duracion_s": 3.15, "vram_antes_mib": 12855.0, "vram_despues_mib": 1807.0}
+{"t": 1796322441.2774253, "evento": "subido", "motivo": "actividad del chat", "duracion_s": 4.62, "vram_antes_mib": 1867.0, "vram_despues_mib": 12873.0}
+{"t": 1796325729.6035893, "evento": "bajado", "motivo": "64 s sin actividad del chat", "duracion_s": 0.29, "vram_antes_mib": 14209.0, "vram_despues_mib": 2109.0}
+{"t": 1796325752.7649589, "evento": "subido", "motivo": "actividad del chat", "duracion_s": 7.25, "vram_antes_mib": 2109.0, "vram_despues_mib": 14207.0}
+{"t": 1796325814.944704, "evento": "bajado", "motivo": "61 s sin actividad del chat", "duracion_s": 0.3, "vram_antes_mib": 14207.0, "vram_despues_mib": 2109.0}

@@ -1,0 +1,16 @@
+{
+  "aprobada": true,
+  "sin_ruta_a_internet": true,
+  "t": 1796305313.3365903,
+  "ruta": "reglas",
+  "intencion": "resumen_material",
+  "modelo": "gemma-3-12b-it",
+  "tokens_entrada": 429,
+  "tokens_salida": 66,
+  "latencia_total_s": 1.284,
+  "aviso": null,
+  "incidentes": [],
+  "respuesta": "NT20045 · «Conferencia sobre movilidad y transporte público»\nUna funcionaria presenta la ampliación de una línea de metro y los cambios propuestos a las tarifas.\nEtiquetas: movilidad, transporte público, metro, tarifas, conferencia de prensa.\n\nResumen del modelo: El registro NT20045 detalla la presentación de una ampliación de línea de metro que reducirá los tiempos de traslado en veinte minutos (00:05:32), además de asegurar que no habrá aumento de tarifas durante el año en curso (00:21:48).",
+  "vram_pico_mib": 13407.0,
+  "util_pico": 99.0
+}

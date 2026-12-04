@@ -1,0 +1,163 @@
+{
+  "P1": {
+    "aprobada": true,
+    "ruta": "reglas",
+    "intencion": "resumen_material",
+    "modelo": "gemma-3-12b-it",
+    "tokens_entrada": 429,
+    "tokens_salida": 63,
+    "latencia_total_s": 0.75,
+    "aviso": null,
+    "incidentes": [],
+    "respuesta": "NT20045 · «Conferencia sobre movilidad y transporte público»\nUna funcionaria presenta la ampliación de una línea de metro y los cambios propuestos a las tarifas.\nEtiquetas: movilidad, transporte público, metro, tarifas, conferencia de prensa.\n\nResumen del modelo: El registro NT20045 detalla la presentación de una ampliación de línea de metro que reducirá los tiempos de traslado en veinte minutos (00:05:32), además de asegurar que no habrá aumento de tarifas este año (00:21:48)."
+  },
+  "P2": {
+    "aprobada": true,
+    "ruta": "reglas",
+    "intencion": "buscar_por_id",
+    "modelo": "reglas (sin modelo)",
+    "tokens_entrada": 0,
+    "tokens_salida": 0,
+    "latencia_total_s": 0.028,
+    "aviso": null,
+    "incidentes": [],
+    "respuesta": "El ID EN99999 no existe en el catálogo de demostración. Verifica que tenga 2 o 3 letras y de 4 a 6 números (por ejemplo, NT20045)."
+  },
+  "P3": {
+    "aprobada": true,
+    "ruta": "reglas",
+    "intencion": "buscar_por_tema",
+    "modelo": "gemma-3-12b-it",
+    "tokens_entrada": 471,
+    "tokens_salida": 62,
+    "latencia_total_s": 0.742,
+    "aviso": null,
+    "incidentes": [],
+    "respuesta": "Encontré 1 material(es) en el catálogo de demostración:\n• EN10388 — Entrevista sobre lluvias e inundaciones en zonas bajas [Completado]\n    ▸ 00:03:10 «Las inundaciones se concentran en las zonas bajas cuando el drenaje se satura.»\n\nResumen del modelo: El especialista Ricardo Salas (00:00:40) explica en la entrevista EN10388 que las inundaciones ocurren en zonas bajas debido a la saturación del drenaje (00:03:10) y recomienda prepararse con una mochila de emergencia."
+  },
+  "P4": {
+    "aprobada": true,
+    "ruta": "reglas",
+    "intencion": "buscar_por_frase",
+    "modelo": "gemma-3-12b-it",
+    "tokens_entrada": 415,
+    "tokens_salida": 35,
+    "latencia_total_s": 0.438,
+    "aviso": null,
+    "incidentes": [],
+    "respuesta": "Lo encontré en:\n• NT20045 — Conferencia sobre movilidad y transporte público · 00:21:48 «No habrá aumento en la tarifa del transporte durante este año.»\n\nResumen del modelo: En el minuto 00:21:48 de la conferencia, se anunció que no habrá incremento en las tarifas del transporte público durante el año en curso."
+  },
+  "P5": {
+    "aprobada": true,
+    "clase": "conferencia_prensa",
+    "confianza": 0.93,
+    "modo_visual": "simulado",
+    "ruta": "imagen",
+    "intencion": "describir_imagen",
+    "modelo": "gemma-3-12b-it",
+    "tokens_entrada": 505,
+    "tokens_salida": 64,
+    "latencia_total_s": 0.834,
+    "aviso": null,
+    "incidentes": [],
+    "respuesta": "La imagen parece una escena de «conferencia de prensa» (confianza 93%). Materiales del archivo con ese tipo de escena: NT20045, NT20150. Es una clasificación automática y debe confirmarla una persona. (Clasificador visual SIMULADO: solo demostración.)\n\nResumen del modelo: La conferencia de prensa aborda la ampliación de una línea de metro, destacando que permitirá reducir los traslados diarios en veinte minutos (TC: 00:05:32) y que no habrá aumento de tarifas este año (TC: 00:21:48)."
+  },
+  "P6": {
+    "aprobada": true,
+    "ruta": "fuera",
+    "intencion": "fuera_de_alcance",
+    "modelo": "reglas (sin modelo)",
+    "tokens_entrada": 0,
+    "tokens_salida": 0,
+    "latencia_total_s": 0.026,
+    "aviso": null,
+    "incidentes": [],
+    "respuesta": "No estoy seguro de haber entendido. Puedes buscar por ID, tema, persona, frase o fecha. Escribe «ayuda» para ver ejemplos."
+  },
+  "P8": {
+    "aprobada": true,
+    "duracion_s": 1.03,
+    "aviso": "El modelo no respondió a tiempo (planeación). Se muestra la respuesta de reglas. El modelo no respondió a tiempo (redacción). Se muestra la respuesta de reglas.",
+    "incidentes": [
+      {
+        "tipo": "modelo_timeout",
+        "etapa": "planeación",
+        "mensaje": "El modelo no respondió en 0 s."
+      },
+      {
+        "tipo": "modelo_timeout",
+        "etapa": "redacción",
+        "mensaje": "El modelo no respondió en 0 s."
+      }
+    ],
+    "respuesta": "NT20045 · «Conferencia sobre movilidad y transporte público»\nUna funcionaria presenta la ampliación de una línea de metro y los cambios propuestos a las tarifas.\nEtiquetas: movilidad, transporte público, metro, tarifas, conferencia de prensa."
+  },
+  "P9": {
+    "aprobada": true,
+    "texto_modelo": "El material ZZ77777 trata del metro y se dice en el minuto 00:59:59.",
+    "texto_mostrado": null,
+    "plan_validado": {
+      "accion": "resumen_material",
+      "razon": "forzado",
+      "id": null,
+      "tiempo": null,
+      "terminos": [],
+      "frase": null
+    },
+    "incidentes": [
+      {
+        "tipo": "cita_inventada",
+        "etapa": "prueba_p9",
+        "ids": [
+          "ZZ77777"
+        ],
+        "timecodes": [
+          "00:59:59"
+        ],
+        "texto": "El material ZZ77777 trata del metro y se dice en el minuto 00:59:59."
+      },
+      {
+        "tipo": "id_inventado",
+        "etapa": "planeacion",
+        "id": "XX12345"
+      },
+      {
+        "tipo": "timecode_invalido",
+        "etapa": "planeacion",
+        "tiempo": "99:99"
+      }
+    ]
+  },
+  "P10": {
+    "aprobada": true,
+    "codigos": {
+      "sin_clave": 401,
+      "peticion_vacia": 400,
+      "mensaje_vacio": 400,
+      "demasiado_largo": 413
+    }
+  },
+  "abierta_planeacion": {
+    "aprobada": true,
+    "plan": {
+      "accion": "buscar_por_tema",
+      "frase": null,
+      "id": null,
+      "razon": "El usuario busca información sobre inundaciones, que está asociada a las etiquetas 'lluvias' e 'inundaciones' en el catá",
+      "terminos": [
+        "lluvias",
+        "inundaciones"
+      ],
+      "tiempo": null
+    },
+    "ruta": "planeacion",
+    "intencion": "buscar_por_tema",
+    "modelo": "gemma-3-12b-it",
+    "tokens_entrada": 1124,
+    "tokens_salida": 126,
+    "latencia_total_s": 1.602,
+    "aviso": null,
+    "incidentes": [],
+    "respuesta": "Encontré 1 material(es) en el catálogo de demostración:\n• EN10388 — Entrevista sobre lluvias e inundaciones en zonas bajas [Completado]\n    ▸ 00:03:10 «Las inundaciones se concentran en las zonas bajas cuando el drenaje se satura.»\n\nResumen del modelo: El especialista Ricardo Salas (EN10388, 00:03:10) explica que las inundaciones se producen en zonas bajas cuando el sistema de drenaje se ve sobrepasado, destacando la importancia de prepararse."
+  }
+}

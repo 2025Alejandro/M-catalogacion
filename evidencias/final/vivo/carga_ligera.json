@@ -1,0 +1,32 @@
+[
+  {
+    "simultaneas": 1,
+    "latencias_s": [
+      0.994
+    ],
+    "latencia_max_s": 0.994,
+    "kv_cache_pico_pct": 4.86,
+    "rechazos_429": 0
+  },
+  {
+    "simultaneas": 2,
+    "latencias_s": [
+      1.084,
+      1.084
+    ],
+    "latencia_max_s": 1.084,
+    "kv_cache_pico_pct": 6.08,
+    "rechazos_429": 0
+  },
+  {
+    "simultaneas": 3,
+    "latencias_s": [
+      1.048,
+      1.049,
+      1.057
+    ],
+    "latencia_max_s": 1.057,
+    "kv_cache_pico_pct": 7.29,
+    "rechazos_429": 0
+  }
+]

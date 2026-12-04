@@ -1,0 +1,18 @@
+{
+  "aprobada": true,
+  "ruta": "reglas",
+  "intencion": "resumen_material",
+  "modelo": "reglas (sin modelo)",
+  "tokens_entrada": 0,
+  "tokens_salida": 0,
+  "latencia_total_s": 9.333,
+  "aviso": "El modelo local no está disponible. Se muestra la respuesta de reglas (modo de respaldo).",
+  "incidentes": [
+    {
+      "etapa": "redacción",
+      "mensaje": "El servidor del modelo no está disponible.",
+      "tipo": "modelo_conexion"
+    }
+  ],
+  "respuesta": "NT20045 · «Conferencia sobre movilidad y transporte público»\nUna funcionaria presenta la ampliación de una línea de metro y los cambios propuestos a las tarifas.\nEtiquetas: movilidad, transporte público, metro, tarifas, conferencia de prensa."
+}

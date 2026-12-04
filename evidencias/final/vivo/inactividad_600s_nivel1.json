@@ -1,0 +1,1777 @@
+{
+  "aprobada": true,
+  "plazo_s": 600.0,
+  "controles": {
+    "primer_mensaje_uso_el_modelo": true,
+    "no_bajo_antes_del_plazo": true,
+    "bajo_poco_despues_del_plazo": true,
+    "vram_libero_mas_de_5_gb": true,
+    "monitoreo_no_lo_sube": true,
+    "mensaje_lo_subio_y_respondio_con_modelo": true,
+    "la_consulta_espero_la_subida": true,
+    "quedo_arriba_el_plazo_completo": true,
+    "se_volvio_a_bajar": true
+  },
+  "bajada_1_s_sin_chat": 606.2,
+  "bajada_2_s_sin_chat": 606.2,
+  "vram_arriba_mib": 13272.0,
+  "vram_abajo_mib": 2249.0,
+  "latencia_con_subida_s": 2.98,
+  "espera_subida_s": 2.008,
+  "respuesta_tras_subir": {
+    "ruta": "reglas",
+    "intencion": "resumen_material",
+    "modelo": "gemma-3-12b-it",
+    "tokens_entrada": 429,
+    "tokens_salida": 63,
+    "latencia_total_s": 2.867,
+    "aviso": null,
+    "incidentes": [],
+    "respuesta": "NT20045 · «Conferencia sobre movilidad y transporte público»\nUna funcionaria presenta la ampliación de una línea de metro y los cambios propuestos a las tarifas.\nEtiquetas: movilidad, transporte público, metro, tarifas, conferencia de prensa.\n\nResumen del modelo: El registro NT20045 detalla la presentación de una ampliación de línea de metro que reducirá los tiempos de traslado en veinte minutos (00:05:32), además de asegurar que no habrá aumento de tarifas este año (00:21:48)."
+  },
+  "linea_de_tiempo": [
+    {
+      "t_s": 1.3,
+      "estado": "activo",
+      "segundos_para_bajar": 599.9,
+      "vram_mib": 13272.0,
+      "nota": "después del primer mensaje"
+    },
+    {
+      "t_s": 1.3,
+      "estado": "activo",
+      "segundos_para_bajar": 599.9,
+      "vram_mib": 13272.0,
+      "nota": ""
+    },
+    {
+      "t_s": 6.3,
+      "estado": "activo",
+      "segundos_para_bajar": 594.9,
+      "vram_mib": 13270.0,
+      "nota": ""
+    },
+    {
+      "t_s": 11.3,
+      "estado": "activo",
+      "segundos_para_bajar": 589.9,
+      "vram_mib": 13302.0,
+      "nota": ""
+    },
+    {
+      "t_s": 16.3,
+      "estado": "activo",
+      "segundos_para_bajar": 584.9,
+      "vram_mib": 13304.0,
+      "nota": ""
+    },
+    {
+      "t_s": 21.3,
+      "estado": "activo",
+      "segundos_para_bajar": 579.9,
+      "vram_mib": 13314.0,
+      "nota": ""
+    },
+    {
+      "t_s": 26.3,
+      "estado": "activo",
+      "segundos_para_bajar": 574.8,
+      "vram_mib": 13313.0,
+      "nota": ""
+    },
+    {
+      "t_s": 31.3,
+      "estado": "activo",
+      "segundos_para_bajar": 569.8,
+      "vram_mib": 13285.0,
+      "nota": ""
+    },
+    {
+      "t_s": 36.3,
+      "estado": "activo",
+      "segundos_para_bajar": 564.8,
+      "vram_mib": 13285.0,
+      "nota": ""
+    },
+    {
+      "t_s": 41.4,
+      "estado": "activo",
+      "segundos_para_bajar": 559.8,
+      "vram_mib": 13285.0,
+      "nota": ""
+    },
+    {
+      "t_s": 46.4,
+      "estado": "activo",
+      "segundos_para_bajar": 554.8,
+      "vram_mib": 13285.0,
+      "nota": ""
+    },
+    {
+      "t_s": 51.4,
+      "estado": "activo",
+      "segundos_para_bajar": 549.8,
+      "vram_mib": 13285.0,
+      "nota": ""
+    },
+    {
+      "t_s": 56.4,
+      "estado": "activo",
+      "segundos_para_bajar": 544.8,
+      "vram_mib": 13285.0,
+      "nota": ""
+    },
+    {
+      "t_s": 61.4,
+      "estado": "activo",
+      "segundos_para_bajar": 539.8,
+      "vram_mib": 13285.0,
+      "nota": ""
+    },
+    {
+      "t_s": 66.4,
+      "estado": "activo",
+      "segundos_para_bajar": 534.8,
+      "vram_mib": 13286.0,
+      "nota": ""
+    },
+    {
+      "t_s": 71.4,
+      "estado": "activo",
+      "segundos_para_bajar": 529.8,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 76.4,
+      "estado": "activo",
+      "segundos_para_bajar": 524.7,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 81.4,
+      "estado": "activo",
+      "segundos_para_bajar": 519.7,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 86.4,
+      "estado": "activo",
+      "segundos_para_bajar": 514.7,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 91.4,
+      "estado": "activo",
+      "segundos_para_bajar": 509.7,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 96.5,
+      "estado": "activo",
+      "segundos_para_bajar": 504.7,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 101.5,
+      "estado": "activo",
+      "segundos_para_bajar": 499.7,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 106.5,
+      "estado": "activo",
+      "segundos_para_bajar": 494.7,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 111.5,
+      "estado": "activo",
+      "segundos_para_bajar": 489.7,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 116.5,
+      "estado": "activo",
+      "segundos_para_bajar": 484.7,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 121.5,
+      "estado": "activo",
+      "segundos_para_bajar": 479.7,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 126.5,
+      "estado": "activo",
+      "segundos_para_bajar": 474.6,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 131.5,
+      "estado": "activo",
+      "segundos_para_bajar": 469.6,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 136.5,
+      "estado": "activo",
+      "segundos_para_bajar": 464.6,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 141.5,
+      "estado": "activo",
+      "segundos_para_bajar": 459.6,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 146.6,
+      "estado": "activo",
+      "segundos_para_bajar": 454.6,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 151.6,
+      "estado": "activo",
+      "segundos_para_bajar": 449.6,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 156.6,
+      "estado": "activo",
+      "segundos_para_bajar": 444.6,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 161.6,
+      "estado": "activo",
+      "segundos_para_bajar": 439.6,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 166.6,
+      "estado": "activo",
+      "segundos_para_bajar": 434.6,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 171.6,
+      "estado": "activo",
+      "segundos_para_bajar": 429.6,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 176.6,
+      "estado": "activo",
+      "segundos_para_bajar": 424.5,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 181.6,
+      "estado": "activo",
+      "segundos_para_bajar": 419.5,
+      "vram_mib": 13274.0,
+      "nota": ""
+    },
+    {
+      "t_s": 186.6,
+      "estado": "activo",
+      "segundos_para_bajar": 414.5,
+      "vram_mib": 13270.0,
+      "nota": ""
+    },
+    {
+      "t_s": 191.6,
+      "estado": "activo",
+      "segundos_para_bajar": 409.5,
+      "vram_mib": 13270.0,
+      "nota": ""
+    },
+    {
+      "t_s": 196.7,
+      "estado": "activo",
+      "segundos_para_bajar": 404.5,
+      "vram_mib": 13274.0,
+      "nota": ""
+    },
+    {
+      "t_s": 201.7,
+      "estado": "activo",
+      "segundos_para_bajar": 399.5,
+      "vram_mib": 13274.0,
+      "nota": ""
+    },
+    {
+      "t_s": 206.7,
+      "estado": "activo",
+      "segundos_para_bajar": 394.5,
+      "vram_mib": 13274.0,
+      "nota": ""
+    },
+    {
+      "t_s": 211.7,
+      "estado": "activo",
+      "segundos_para_bajar": 389.5,
+      "vram_mib": 13274.0,
+      "nota": ""
+    },
+    {
+      "t_s": 216.7,
+      "estado": "activo",
+      "segundos_para_bajar": 384.5,
+      "vram_mib": 13274.0,
+      "nota": ""
+    },
+    {
+      "t_s": 221.7,
+      "estado": "activo",
+      "segundos_para_bajar": 379.5,
+      "vram_mib": 13274.0,
+      "nota": ""
+    },
+    {
+      "t_s": 226.7,
+      "estado": "activo",
+      "segundos_para_bajar": 374.4,
+      "vram_mib": 13274.0,
+      "nota": ""
+    },
+    {
+      "t_s": 231.7,
+      "estado": "activo",
+      "segundos_para_bajar": 369.4,
+      "vram_mib": 13274.0,
+      "nota": ""
+    },
+    {
+      "t_s": 236.7,
+      "estado": "activo",
+      "segundos_para_bajar": 364.4,
+      "vram_mib": 13274.0,
+      "nota": ""
+    },
+    {
+      "t_s": 241.7,
+      "estado": "activo",
+      "segundos_para_bajar": 359.4,
+      "vram_mib": 13274.0,
+      "nota": ""
+    },
+    {
+      "t_s": 246.8,
+      "estado": "activo",
+      "segundos_para_bajar": 354.4,
+      "vram_mib": 13274.0,
+      "nota": ""
+    },
+    {
+      "t_s": 251.8,
+      "estado": "activo",
+      "segundos_para_bajar": 349.4,
+      "vram_mib": 13274.0,
+      "nota": ""
+    },
+    {
+      "t_s": 256.8,
+      "estado": "activo",
+      "segundos_para_bajar": 344.4,
+      "vram_mib": 13274.0,
+      "nota": ""
+    },
+    {
+      "t_s": 261.8,
+      "estado": "activo",
+      "segundos_para_bajar": 339.4,
+      "vram_mib": 13274.0,
+      "nota": ""
+    },
+    {
+      "t_s": 266.8,
+      "estado": "activo",
+      "segundos_para_bajar": 334.4,
+      "vram_mib": 13274.0,
+      "nota": ""
+    },
+    {
+      "t_s": 271.8,
+      "estado": "activo",
+      "segundos_para_bajar": 329.4,
+      "vram_mib": 13274.0,
+      "nota": ""
+    },
+    {
+      "t_s": 276.8,
+      "estado": "activo",
+      "segundos_para_bajar": 324.4,
+      "vram_mib": 13274.0,
+      "nota": ""
+    },
+    {
+      "t_s": 281.8,
+      "estado": "activo",
+      "segundos_para_bajar": 319.3,
+      "vram_mib": 13274.0,
+      "nota": ""
+    },
+    {
+      "t_s": 286.8,
+      "estado": "activo",
+      "segundos_para_bajar": 314.3,
+      "vram_mib": 13274.0,
+      "nota": ""
+    },
+    {
+      "t_s": 291.8,
+      "estado": "activo",
+      "segundos_para_bajar": 309.3,
+      "vram_mib": 13274.0,
+      "nota": ""
+    },
+    {
+      "t_s": 296.9,
+      "estado": "activo",
+      "segundos_para_bajar": 304.3,
+      "vram_mib": 13274.0,
+      "nota": ""
+    },
+    {
+      "t_s": 301.9,
+      "estado": "activo",
+      "segundos_para_bajar": 299.3,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 306.9,
+      "estado": "activo",
+      "segundos_para_bajar": 294.3,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 311.9,
+      "estado": "activo",
+      "segundos_para_bajar": 289.3,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 316.9,
+      "estado": "activo",
+      "segundos_para_bajar": 284.3,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 321.9,
+      "estado": "activo",
+      "segundos_para_bajar": 279.3,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 326.9,
+      "estado": "activo",
+      "segundos_para_bajar": 274.3,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 331.9,
+      "estado": "activo",
+      "segundos_para_bajar": 269.2,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 336.9,
+      "estado": "activo",
+      "segundos_para_bajar": 264.2,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 341.9,
+      "estado": "activo",
+      "segundos_para_bajar": 259.2,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 346.9,
+      "estado": "activo",
+      "segundos_para_bajar": 254.2,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 352.0,
+      "estado": "activo",
+      "segundos_para_bajar": 249.2,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 357.0,
+      "estado": "activo",
+      "segundos_para_bajar": 244.2,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 362.0,
+      "estado": "activo",
+      "segundos_para_bajar": 239.2,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 367.0,
+      "estado": "activo",
+      "segundos_para_bajar": 234.2,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 372.0,
+      "estado": "activo",
+      "segundos_para_bajar": 229.2,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 377.0,
+      "estado": "activo",
+      "segundos_para_bajar": 224.2,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 382.0,
+      "estado": "activo",
+      "segundos_para_bajar": 219.1,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 387.0,
+      "estado": "activo",
+      "segundos_para_bajar": 214.1,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 392.0,
+      "estado": "activo",
+      "segundos_para_bajar": 209.1,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 397.0,
+      "estado": "activo",
+      "segundos_para_bajar": 204.1,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 402.1,
+      "estado": "activo",
+      "segundos_para_bajar": 199.1,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 407.1,
+      "estado": "activo",
+      "segundos_para_bajar": 194.1,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 412.1,
+      "estado": "activo",
+      "segundos_para_bajar": 189.1,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 417.1,
+      "estado": "activo",
+      "segundos_para_bajar": 184.1,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 422.1,
+      "estado": "activo",
+      "segundos_para_bajar": 179.1,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 427.1,
+      "estado": "activo",
+      "segundos_para_bajar": 174.0,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 432.1,
+      "estado": "activo",
+      "segundos_para_bajar": 169.0,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 437.1,
+      "estado": "activo",
+      "segundos_para_bajar": 164.0,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 442.1,
+      "estado": "activo",
+      "segundos_para_bajar": 159.0,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 447.2,
+      "estado": "activo",
+      "segundos_para_bajar": 154.0,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 452.2,
+      "estado": "activo",
+      "segundos_para_bajar": 149.0,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 457.2,
+      "estado": "activo",
+      "segundos_para_bajar": 144.0,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 462.2,
+      "estado": "activo",
+      "segundos_para_bajar": 139.0,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 467.2,
+      "estado": "activo",
+      "segundos_para_bajar": 134.0,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 472.2,
+      "estado": "activo",
+      "segundos_para_bajar": 129.0,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 477.2,
+      "estado": "activo",
+      "segundos_para_bajar": 123.9,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 482.2,
+      "estado": "activo",
+      "segundos_para_bajar": 118.9,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 487.2,
+      "estado": "activo",
+      "segundos_para_bajar": 113.9,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 492.2,
+      "estado": "activo",
+      "segundos_para_bajar": 108.9,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 497.3,
+      "estado": "activo",
+      "segundos_para_bajar": 103.9,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 502.3,
+      "estado": "activo",
+      "segundos_para_bajar": 98.9,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 507.3,
+      "estado": "activo",
+      "segundos_para_bajar": 93.9,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 512.3,
+      "estado": "activo",
+      "segundos_para_bajar": 88.9,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 517.3,
+      "estado": "activo",
+      "segundos_para_bajar": 83.9,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 522.3,
+      "estado": "activo",
+      "segundos_para_bajar": 78.9,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 527.3,
+      "estado": "activo",
+      "segundos_para_bajar": 73.8,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 532.3,
+      "estado": "activo",
+      "segundos_para_bajar": 68.8,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 537.3,
+      "estado": "activo",
+      "segundos_para_bajar": 63.8,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 542.3,
+      "estado": "activo",
+      "segundos_para_bajar": 58.8,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 547.4,
+      "estado": "activo",
+      "segundos_para_bajar": 53.8,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 552.4,
+      "estado": "activo",
+      "segundos_para_bajar": 48.8,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 557.4,
+      "estado": "activo",
+      "segundos_para_bajar": 43.8,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 562.4,
+      "estado": "activo",
+      "segundos_para_bajar": 38.8,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 567.4,
+      "estado": "activo",
+      "segundos_para_bajar": 33.8,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 572.4,
+      "estado": "activo",
+      "segundos_para_bajar": 28.8,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 577.4,
+      "estado": "activo",
+      "segundos_para_bajar": 23.8,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 582.4,
+      "estado": "activo",
+      "segundos_para_bajar": 18.7,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 587.4,
+      "estado": "activo",
+      "segundos_para_bajar": 13.7,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 592.4,
+      "estado": "activo",
+      "segundos_para_bajar": 8.7,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 597.5,
+      "estado": "activo",
+      "segundos_para_bajar": 3.7,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 602.5,
+      "estado": "bajando",
+      "segundos_para_bajar": null,
+      "vram_mib": 7789.0,
+      "nota": ""
+    },
+    {
+      "t_s": 607.5,
+      "estado": "dormido",
+      "segundos_para_bajar": null,
+      "vram_mib": 2249.0,
+      "nota": ""
+    },
+    {
+      "t_s": 612.5,
+      "estado": "dormido",
+      "segundos_para_bajar": null,
+      "vram_mib": 2249.0,
+      "nota": "leyendo monitoreo con el modelo abajo"
+    },
+    {
+      "t_s": 617.5,
+      "estado": "dormido",
+      "segundos_para_bajar": null,
+      "vram_mib": 2249.0,
+      "nota": "leyendo monitoreo con el modelo abajo"
+    },
+    {
+      "t_s": 622.5,
+      "estado": "dormido",
+      "segundos_para_bajar": null,
+      "vram_mib": 2249.0,
+      "nota": "leyendo monitoreo con el modelo abajo"
+    },
+    {
+      "t_s": 625.5,
+      "estado": "activo",
+      "segundos_para_bajar": 599.9,
+      "vram_mib": 13275.0,
+      "nota": "después del mensaje que lo sube"
+    },
+    {
+      "t_s": 625.5,
+      "estado": "activo",
+      "segundos_para_bajar": 599.9,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 630.5,
+      "estado": "activo",
+      "segundos_para_bajar": 594.9,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 635.5,
+      "estado": "activo",
+      "segundos_para_bajar": 589.9,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 640.5,
+      "estado": "activo",
+      "segundos_para_bajar": 584.9,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 645.5,
+      "estado": "activo",
+      "segundos_para_bajar": 579.9,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 650.5,
+      "estado": "activo",
+      "segundos_para_bajar": 574.9,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 655.6,
+      "estado": "activo",
+      "segundos_para_bajar": 569.9,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 660.6,
+      "estado": "activo",
+      "segundos_para_bajar": 564.8,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 665.6,
+      "estado": "activo",
+      "segundos_para_bajar": 559.8,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 670.6,
+      "estado": "activo",
+      "segundos_para_bajar": 554.8,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 675.6,
+      "estado": "activo",
+      "segundos_para_bajar": 549.8,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 680.6,
+      "estado": "activo",
+      "segundos_para_bajar": 544.8,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 685.6,
+      "estado": "activo",
+      "segundos_para_bajar": 539.8,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 690.6,
+      "estado": "activo",
+      "segundos_para_bajar": 534.8,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 695.6,
+      "estado": "activo",
+      "segundos_para_bajar": 529.8,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 700.7,
+      "estado": "activo",
+      "segundos_para_bajar": 524.8,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 705.7,
+      "estado": "activo",
+      "segundos_para_bajar": 519.8,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 710.7,
+      "estado": "activo",
+      "segundos_para_bajar": 514.7,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 715.7,
+      "estado": "activo",
+      "segundos_para_bajar": 509.7,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 720.7,
+      "estado": "activo",
+      "segundos_para_bajar": 504.7,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 725.7,
+      "estado": "activo",
+      "segundos_para_bajar": 499.7,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 730.7,
+      "estado": "activo",
+      "segundos_para_bajar": 494.7,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 735.7,
+      "estado": "activo",
+      "segundos_para_bajar": 489.7,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 740.7,
+      "estado": "activo",
+      "segundos_para_bajar": 484.7,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 745.7,
+      "estado": "activo",
+      "segundos_para_bajar": 479.7,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 750.7,
+      "estado": "activo",
+      "segundos_para_bajar": 474.7,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 755.8,
+      "estado": "activo",
+      "segundos_para_bajar": 469.7,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 760.8,
+      "estado": "activo",
+      "segundos_para_bajar": 464.7,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 765.8,
+      "estado": "activo",
+      "segundos_para_bajar": 459.6,
+      "vram_mib": 13275.0,
+      "nota": ""
+    },
+    {
+      "t_s": 770.8,
+      "estado": "activo",
+      "segundos_para_bajar": 454.6,
+      "vram_mib": 13271.0,
+      "nota": ""
+    },
+    {
+      "t_s": 775.8,
+      "estado": "activo",
+      "segundos_para_bajar": 449.6,
+      "vram_mib": 13271.0,
+      "nota": ""
+    },
+    {
+      "t_s": 780.8,
+      "estado": "activo",
+      "segundos_para_bajar": 444.6,
+      "vram_mib": 13271.0,
+      "nota": ""
+    },
+    {
+      "t_s": 785.8,
+      "estado": "activo",
+      "segundos_para_bajar": 439.6,
+      "vram_mib": 13271.0,
+      "nota": ""
+    },
+    {
+      "t_s": 790.8,
+      "estado": "activo",
+      "segundos_para_bajar": 434.6,
+      "vram_mib": 13271.0,
+      "nota": ""
+    },
+    {
+      "t_s": 795.8,
+      "estado": "activo",
+      "segundos_para_bajar": 429.6,
+      "vram_mib": 13271.0,
+      "nota": ""
+    },
+    {
+      "t_s": 800.8,
+      "estado": "activo",
+      "segundos_para_bajar": 424.6,
+      "vram_mib": 13271.0,
+      "nota": ""
+    },
+    {
+      "t_s": 805.9,
+      "estado": "activo",
+      "segundos_para_bajar": 419.6,
+      "vram_mib": 13271.0,
+      "nota": ""
+    },
+    {
+      "t_s": 810.9,
+      "estado": "activo",
+      "segundos_para_bajar": 414.6,
+      "vram_mib": 13271.0,
+      "nota": ""
+    },
+    {
+      "t_s": 815.9,
+      "estado": "activo",
+      "segundos_para_bajar": 409.5,
+      "vram_mib": 13271.0,
+      "nota": ""
+    },
+    {
+      "t_s": 820.9,
+      "estado": "activo",
+      "segundos_para_bajar": 404.5,
+      "vram_mib": 13271.0,
+      "nota": ""
+    },
+    {
+      "t_s": 825.9,
+      "estado": "activo",
+      "segundos_para_bajar": 399.5,
+      "vram_mib": 13271.0,
+      "nota": ""
+    },
+    {
+      "t_s": 830.9,
+      "estado": "activo",
+      "segundos_para_bajar": 394.5,
+      "vram_mib": 13271.0,
+      "nota": ""
+    },
+    {
+      "t_s": 835.9,
+      "estado": "activo",
+      "segundos_para_bajar": 389.5,
+      "vram_mib": 13271.0,
+      "nota": ""
+    },
+    {
+      "t_s": 840.9,
+      "estado": "activo",
+      "segundos_para_bajar": 384.5,
+      "vram_mib": 13271.0,
+      "nota": ""
+    },
+    {
+      "t_s": 845.9,
+      "estado": "activo",
+      "segundos_para_bajar": 379.5,
+      "vram_mib": 13271.0,
+      "nota": ""
+    },
+    {
+      "t_s": 850.9,
+      "estado": "activo",
+      "segundos_para_bajar": 374.5,
+      "vram_mib": 13271.0,
+      "nota": ""
+    },
+    {
+      "t_s": 856.0,
+      "estado": "activo",
+      "segundos_para_bajar": 369.5,
+      "vram_mib": 13271.0,
+      "nota": ""
+    },
+    {
+      "t_s": 861.0,
+      "estado": "activo",
+      "segundos_para_bajar": 364.4,
+      "vram_mib": 13271.0,
+      "nota": ""
+    },
+    {
+      "t_s": 866.0,
+      "estado": "activo",
+      "segundos_para_bajar": 359.4,
+      "vram_mib": 13271.0,
+      "nota": ""
+    },
+    {
+      "t_s": 871.0,
+      "estado": "activo",
+      "segundos_para_bajar": 354.4,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 876.0,
+      "estado": "activo",
+      "segundos_para_bajar": 349.4,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 881.0,
+      "estado": "activo",
+      "segundos_para_bajar": 344.4,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 886.0,
+      "estado": "activo",
+      "segundos_para_bajar": 339.4,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 891.0,
+      "estado": "activo",
+      "segundos_para_bajar": 334.4,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 896.0,
+      "estado": "activo",
+      "segundos_para_bajar": 329.4,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 901.0,
+      "estado": "activo",
+      "segundos_para_bajar": 324.4,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 906.1,
+      "estado": "activo",
+      "segundos_para_bajar": 319.4,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 911.1,
+      "estado": "activo",
+      "segundos_para_bajar": 314.4,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 916.1,
+      "estado": "activo",
+      "segundos_para_bajar": 309.3,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 921.1,
+      "estado": "activo",
+      "segundos_para_bajar": 304.3,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 926.1,
+      "estado": "activo",
+      "segundos_para_bajar": 299.3,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 931.1,
+      "estado": "activo",
+      "segundos_para_bajar": 294.3,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 936.1,
+      "estado": "activo",
+      "segundos_para_bajar": 289.3,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 941.1,
+      "estado": "activo",
+      "segundos_para_bajar": 284.3,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 946.1,
+      "estado": "activo",
+      "segundos_para_bajar": 279.3,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 951.1,
+      "estado": "activo",
+      "segundos_para_bajar": 274.3,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 956.2,
+      "estado": "activo",
+      "segundos_para_bajar": 269.3,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 961.2,
+      "estado": "activo",
+      "segundos_para_bajar": 264.3,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 966.2,
+      "estado": "activo",
+      "segundos_para_bajar": 259.2,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 971.2,
+      "estado": "activo",
+      "segundos_para_bajar": 254.2,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 976.2,
+      "estado": "activo",
+      "segundos_para_bajar": 249.2,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 981.2,
+      "estado": "activo",
+      "segundos_para_bajar": 244.2,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 986.2,
+      "estado": "activo",
+      "segundos_para_bajar": 239.2,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 991.2,
+      "estado": "activo",
+      "segundos_para_bajar": 234.2,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 996.2,
+      "estado": "activo",
+      "segundos_para_bajar": 229.2,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1001.2,
+      "estado": "activo",
+      "segundos_para_bajar": 224.2,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1006.3,
+      "estado": "activo",
+      "segundos_para_bajar": 219.2,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1011.3,
+      "estado": "activo",
+      "segundos_para_bajar": 214.2,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1016.3,
+      "estado": "activo",
+      "segundos_para_bajar": 209.1,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1021.3,
+      "estado": "activo",
+      "segundos_para_bajar": 204.1,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1026.3,
+      "estado": "activo",
+      "segundos_para_bajar": 199.1,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1031.3,
+      "estado": "activo",
+      "segundos_para_bajar": 194.1,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1036.3,
+      "estado": "activo",
+      "segundos_para_bajar": 189.1,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1041.3,
+      "estado": "activo",
+      "segundos_para_bajar": 184.1,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1046.3,
+      "estado": "activo",
+      "segundos_para_bajar": 179.1,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1051.3,
+      "estado": "activo",
+      "segundos_para_bajar": 174.1,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1056.4,
+      "estado": "activo",
+      "segundos_para_bajar": 169.1,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1061.4,
+      "estado": "activo",
+      "segundos_para_bajar": 164.1,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1066.4,
+      "estado": "activo",
+      "segundos_para_bajar": 159.0,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1071.4,
+      "estado": "activo",
+      "segundos_para_bajar": 154.0,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1076.4,
+      "estado": "activo",
+      "segundos_para_bajar": 149.0,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1081.4,
+      "estado": "activo",
+      "segundos_para_bajar": 144.0,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1086.4,
+      "estado": "activo",
+      "segundos_para_bajar": 139.0,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1091.4,
+      "estado": "activo",
+      "segundos_para_bajar": 134.0,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1096.4,
+      "estado": "activo",
+      "segundos_para_bajar": 129.0,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1101.4,
+      "estado": "activo",
+      "segundos_para_bajar": 124.0,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1106.4,
+      "estado": "activo",
+      "segundos_para_bajar": 119.0,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1111.5,
+      "estado": "activo",
+      "segundos_para_bajar": 114.0,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1116.5,
+      "estado": "activo",
+      "segundos_para_bajar": 108.9,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1121.5,
+      "estado": "activo",
+      "segundos_para_bajar": 103.9,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1126.5,
+      "estado": "activo",
+      "segundos_para_bajar": 98.9,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1131.5,
+      "estado": "activo",
+      "segundos_para_bajar": 93.9,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1136.5,
+      "estado": "activo",
+      "segundos_para_bajar": 88.9,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1141.5,
+      "estado": "activo",
+      "segundos_para_bajar": 83.9,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1146.5,
+      "estado": "activo",
+      "segundos_para_bajar": 78.9,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1151.5,
+      "estado": "activo",
+      "segundos_para_bajar": 73.9,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1156.5,
+      "estado": "activo",
+      "segundos_para_bajar": 68.9,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1161.6,
+      "estado": "activo",
+      "segundos_para_bajar": 63.9,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1166.6,
+      "estado": "activo",
+      "segundos_para_bajar": 58.9,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1171.6,
+      "estado": "activo",
+      "segundos_para_bajar": 53.8,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1176.6,
+      "estado": "activo",
+      "segundos_para_bajar": 48.8,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1181.6,
+      "estado": "activo",
+      "segundos_para_bajar": 43.8,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1186.6,
+      "estado": "activo",
+      "segundos_para_bajar": 38.8,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1191.6,
+      "estado": "activo",
+      "segundos_para_bajar": 33.8,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1196.6,
+      "estado": "activo",
+      "segundos_para_bajar": 28.8,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1201.6,
+      "estado": "activo",
+      "segundos_para_bajar": 23.8,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1206.6,
+      "estado": "activo",
+      "segundos_para_bajar": 18.8,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1211.6,
+      "estado": "activo",
+      "segundos_para_bajar": 13.8,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1216.7,
+      "estado": "activo",
+      "segundos_para_bajar": 8.8,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1221.7,
+      "estado": "activo",
+      "segundos_para_bajar": 3.7,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1226.7,
+      "estado": "activo",
+      "segundos_para_bajar": 0.0,
+      "vram_mib": 13280.0,
+      "nota": ""
+    },
+    {
+      "t_s": 1231.7,
+      "estado": "dormido",
+      "segundos_para_bajar": null,
+      "vram_mib": 2254.0,
+      "nota": ""
+    }
+  ]
+}

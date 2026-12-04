@@ -1,0 +1,66 @@
+{
+  "filas": [
+    {
+      "consulta": "corta (por ID)",
+      "mensaje": "¿De qué trata el NT20045?",
+      "ruta": "reglas",
+      "tokens_entrada": 428,
+      "tokens_salida": 63,
+      "latencia_total_s": 0.95,
+      "vram_antes_mib": 14709.0,
+      "vram_pico_mib": 14709.0,
+      "util_pico_pct": 99.0,
+      "tokens_por_segundo": 68.48
+    },
+    {
+      "consulta": "larga (resumen)",
+      "mensaje": "Hazme un resumen de qué trata el NT20045, quién habla y qué se anunció sobre las tarifas",
+      "ruta": "reglas",
+      "tokens_entrada": 440,
+      "tokens_salida": 66,
+      "latencia_total_s": 0.995,
+      "vram_antes_mib": 14709.0,
+      "vram_pico_mib": 14709.0,
+      "util_pico_pct": 99.0,
+      "tokens_por_segundo": 68.18
+    },
+    {
+      "consulta": "con imagen",
+      "mensaje": "¿Qué escena es esta imagen?",
+      "ruta": "imagen",
+      "tokens_entrada": 505,
+      "tokens_salida": 63,
+      "latencia_total_s": 0.898,
+      "vram_antes_mib": 14709.0,
+      "vram_pico_mib": 14710.0,
+      "util_pico_pct": 99.0,
+      "tokens_por_segundo": 74.12
+    }
+  ],
+  "metricas_vllm": {
+    "disponibles": [
+      "vllm:e2e_request_latency_seconds",
+      "vllm:generation_tokens_total",
+      "vllm:kv_cache_usage_perc",
+      "vllm:num_requests_running",
+      "vllm:num_requests_waiting",
+      "vllm:prompt_tokens_total",
+      "vllm:time_to_first_token_seconds"
+    ],
+    "vllm:prompt_tokens_total": 9589.0,
+    "vllm:generation_tokens_total": 1109.0,
+    "vllm:kv_cache_usage_perc": 0.0,
+    "vllm:num_requests_running": 0.0,
+    "vllm:num_requests_waiting": 0.0,
+    "vllm:time_to_first_token_seconds": {
+      "cuenta": 20.0,
+      "suma": 3.9652774333953857,
+      "promedio": 0.19826387166976928
+    },
+    "vllm:e2e_request_latency_seconds": {
+      "cuenta": 18.0,
+      "suma": 15.308616876602173,
+      "promedio": 0.8504787153667874
+    }
+  }
+}

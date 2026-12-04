@@ -1,0 +1,265 @@
+{
+  "aprobada": true,
+  "plazo_s": 60.0,
+  "controles": {
+    "primer_mensaje_uso_el_modelo": true,
+    "no_bajo_antes_del_plazo": true,
+    "bajo_poco_despues_del_plazo": true,
+    "vram_libero_mas_de_5_gb": true,
+    "monitoreo_no_lo_sube": true,
+    "mensaje_lo_subio_y_respondio_con_modelo": true,
+    "la_consulta_espero_la_subida": true,
+    "quedo_arriba_el_plazo_completo": true,
+    "se_volvio_a_bajar": true
+  },
+  "bajada_1_s_sin_chat": 65.1,
+  "bajada_2_s_sin_chat": 65.1,
+  "vram_arriba_mib": 14209.0,
+  "vram_abajo_mib": 2109.0,
+  "latencia_con_subida_s": 8.26,
+  "espera_subida_s": 7.028,
+  "respuesta_tras_subir": {
+    "ruta": "reglas",
+    "intencion": "resumen_material",
+    "modelo": "gemma-3-12b-it",
+    "tokens_entrada": 429,
+    "tokens_salida": 62,
+    "latencia_total_s": 8.037,
+    "aviso": null,
+    "incidentes": [],
+    "respuesta": "NT20045 · «Conferencia sobre movilidad y transporte público»\nUna funcionaria presenta la ampliación de una línea de metro y los cambios propuestos a las tarifas.\nEtiquetas: movilidad, transporte público, metro, tarifas, conferencia de prensa.\n\nResumen del modelo: El registro NT20045 detalla la presentación de una ampliación de línea de metro que reducirá los tiempos de traslado en veinte minutos (00:05:32) y asegura que no habrá aumento de tarifas este año (00:21:48)."
+  },
+  "linea_de_tiempo": [
+    {
+      "t_s": 1.8,
+      "estado": "activo",
+      "segundos_para_bajar": 59.6,
+      "vram_mib": 14209.0,
+      "nota": "después del primer mensaje"
+    },
+    {
+      "t_s": 1.8,
+      "estado": "activo",
+      "segundos_para_bajar": 59.6,
+      "vram_mib": 14209.0,
+      "nota": ""
+    },
+    {
+      "t_s": 6.8,
+      "estado": "activo",
+      "segundos_para_bajar": 54.6,
+      "vram_mib": 14209.0,
+      "nota": ""
+    },
+    {
+      "t_s": 11.8,
+      "estado": "activo",
+      "segundos_para_bajar": 49.6,
+      "vram_mib": 14209.0,
+      "nota": ""
+    },
+    {
+      "t_s": 16.8,
+      "estado": "activo",
+      "segundos_para_bajar": 44.6,
+      "vram_mib": 14209.0,
+      "nota": ""
+    },
+    {
+      "t_s": 21.8,
+      "estado": "activo",
+      "segundos_para_bajar": 39.6,
+      "vram_mib": 14209.0,
+      "nota": ""
+    },
+    {
+      "t_s": 26.8,
+      "estado": "activo",
+      "segundos_para_bajar": 34.6,
+      "vram_mib": 14209.0,
+      "nota": ""
+    },
+    {
+      "t_s": 31.8,
+      "estado": "activo",
+      "segundos_para_bajar": 29.5,
+      "vram_mib": 14209.0,
+      "nota": ""
+    },
+    {
+      "t_s": 36.8,
+      "estado": "activo",
+      "segundos_para_bajar": 24.5,
+      "vram_mib": 14209.0,
+      "nota": ""
+    },
+    {
+      "t_s": 41.8,
+      "estado": "activo",
+      "segundos_para_bajar": 19.5,
+      "vram_mib": 14209.0,
+      "nota": ""
+    },
+    {
+      "t_s": 46.9,
+      "estado": "activo",
+      "segundos_para_bajar": 14.5,
+      "vram_mib": 14209.0,
+      "nota": ""
+    },
+    {
+      "t_s": 51.9,
+      "estado": "activo",
+      "segundos_para_bajar": 9.5,
+      "vram_mib": 14209.0,
+      "nota": ""
+    },
+    {
+      "t_s": 56.9,
+      "estado": "activo",
+      "segundos_para_bajar": 4.5,
+      "vram_mib": 14209.0,
+      "nota": ""
+    },
+    {
+      "t_s": 61.9,
+      "estado": "activo",
+      "segundos_para_bajar": 0.0,
+      "vram_mib": 14209.0,
+      "nota": ""
+    },
+    {
+      "t_s": 66.9,
+      "estado": "dormido",
+      "segundos_para_bajar": null,
+      "vram_mib": 2109.0,
+      "nota": ""
+    },
+    {
+      "t_s": 71.9,
+      "estado": "dormido",
+      "segundos_para_bajar": null,
+      "vram_mib": 2109.0,
+      "nota": "leyendo monitoreo con el modelo abajo"
+    },
+    {
+      "t_s": 76.9,
+      "estado": "dormido",
+      "segundos_para_bajar": null,
+      "vram_mib": 2109.0,
+      "nota": "leyendo monitoreo con el modelo abajo"
+    },
+    {
+      "t_s": 81.9,
+      "estado": "dormido",
+      "segundos_para_bajar": null,
+      "vram_mib": 2109.0,
+      "nota": "leyendo monitoreo con el modelo abajo"
+    },
+    {
+      "t_s": 90.2,
+      "estado": "activo",
+      "segundos_para_bajar": 59.9,
+      "vram_mib": 14207.0,
+      "nota": "después del mensaje que lo sube"
+    },
+    {
+      "t_s": 90.2,
+      "estado": "activo",
+      "segundos_para_bajar": 59.8,
+      "vram_mib": 14207.0,
+      "nota": ""
+    },
+    {
+      "t_s": 95.2,
+      "estado": "activo",
+      "segundos_para_bajar": 54.8,
+      "vram_mib": 14207.0,
+      "nota": ""
+    },
+    {
+      "t_s": 100.2,
+      "estado": "activo",
+      "segundos_para_bajar": 49.8,
+      "vram_mib": 14207.0,
+      "nota": ""
+    },
+    {
+      "t_s": 105.2,
+      "estado": "activo",
+      "segundos_para_bajar": 44.8,
+      "vram_mib": 14207.0,
+      "nota": ""
+    },
+    {
+      "t_s": 110.2,
+      "estado": "activo",
+      "segundos_para_bajar": 39.8,
+      "vram_mib": 14207.0,
+      "nota": ""
+    },
+    {
+      "t_s": 115.2,
+      "estado": "activo",
+      "segundos_para_bajar": 34.8,
+      "vram_mib": 14207.0,
+      "nota": ""
+    },
+    {
+      "t_s": 120.3,
+      "estado": "activo",
+      "segundos_para_bajar": 29.8,
+      "vram_mib": 14207.0,
+      "nota": ""
+    },
+    {
+      "t_s": 125.3,
+      "estado": "activo",
+      "segundos_para_bajar": 24.8,
+      "vram_mib": 14207.0,
+      "nota": ""
+    },
+    {
+      "t_s": 130.3,
+      "estado": "activo",
+      "segundos_para_bajar": 19.8,
+      "vram_mib": 14207.0,
+      "nota": ""
+    },
+    {
+      "t_s": 135.3,
+      "estado": "activo",
+      "segundos_para_bajar": 14.8,
+      "vram_mib": 14207.0,
+      "nota": ""
+    },
+    {
+      "t_s": 140.3,
+      "estado": "activo",
+      "segundos_para_bajar": 9.7,
+      "vram_mib": 14207.0,
+      "nota": ""
+    },
+    {
+      "t_s": 145.3,
+      "estado": "activo",
+      "segundos_para_bajar": 4.7,
+      "vram_mib": 14207.0,
+      "nota": ""
+    },
+    {
+      "t_s": 150.3,
+      "estado": "activo",
+      "segundos_para_bajar": 0.0,
+      "vram_mib": 14207.0,
+      "nota": ""
+    },
+    {
+      "t_s": 155.3,
+      "estado": "dormido",
+      "segundos_para_bajar": null,
+      "vram_mib": 2109.0,
+      "nota": ""
+    }
+  ]
+}
